@@ -1,0 +1,11 @@
+ticket_id,customer_name,description,creation_date
+INC001,John Doe,My primary monitor is completely black and won't turn on.,2026-03-20
+INC002,Maria Silva,I forgot my password for the main CRM portal.,2026-03-20
+INC003,Elisa Brown,The internet connection keeps dropping every 5 minutes.,2026-03-21
+INC004,Carlos Santos,Need to install the new VPN client for remote work.,2026-03-21
+INC005,Ana Oliveira,My keyboard is typing double letters.,2026-03-21
+INC006,Peter Jones,I cannot access the shared network drive (Z:).,2026-03-22
+INC007,Lucia Costa,The printer on the 3rd floor is out of toner.,2026-03-22
+INC008,Mark Smith,Account locked out after too many failed login attempts.,2026-03-22
+INC009,Sarah Lee,Wi-Fi is very slow in the conference room.,2026-03-22
+INC010,David Kim,Blue screen of death (BSOD) when opening the browser.,2026-03-22
